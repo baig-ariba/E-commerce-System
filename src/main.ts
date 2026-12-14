@@ -27,10 +27,17 @@ async function displayProducts(): Promise<void>{
                 let dPrice: number = item.getPriceWithTax(item.price, item.category);
                 let totPrice: number = item.totalPrice(item.price, dPrice, tPrice);
                 let productDetails = [item.id, item.title, item.description, item.category, item.price, dPrice, tPrice, totPrice];
+                let j=0;
                 for(let p of productDetails){
                     const cell = document.createElement("td");
-                    if(typeof p === "number" && p!=item.id){
-                        cell.textContent = `$${p}`; 
+                    if(typeof p === "number"){
+                        if(j===0){
+                            cell.textContent = `${p}`; 
+                        }
+                        else{
+                            cell.textContent = `$${p}`; 
+                        }
+                        j++;
                     }
                     else{
                         cell.textContent = String(p ?? "");           
