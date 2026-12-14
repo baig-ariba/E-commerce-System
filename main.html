@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <script src="dist/main.js" type="module" defer></script>
+        <link rel="stylesheet" href="style.css"/>
+        <title>E-commerce System</title>
+    </head>
+    <body>
+        <h1>PRODUCT INVENTORY</h1>
+        <div class="inventoryTable">
+            <table>
+                <thead>
+                    <tr>
+                        <th></th>
+                        <th>Title</th>
+                        <th>Description</th>
+                        <th>Category</th>
+                        <th>Price</th>
+                        <th>Discount</th>
+                        <th>Tax</th>
+                        <th>Total Price</th>
+                    </tr>
+                </thead>
+                <tbody id="inventory"></tbody>
+            </table>
+        </div>
+        <button class="fetchInventory">Load Inventory</button>
+    </body>
+</html>
